@@ -1,0 +1,13 @@
+SESSION_SECRET=cambia-esta-clave-larga
+APP_URL=http://localhost:8787
+LOGIN_PASSWORD=
+
+# Publicacion v1: Meta nativo (Instagram + Facebook Page)
+# Deja vacio para dry-run (marca publicado sin salir a redes)
+META_PAGE_ID=
+META_IG_USER_ID=
+META_PAGE_ACCESS_TOKEN=
+
+# Aviso interno
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=

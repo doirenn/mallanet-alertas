@@ -1,0 +1,33 @@
+{
+  "name": "mallanet-alertas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite",
+    "dev:worker": "node scripts/ensure-dist.mjs && wrangler dev --port 8787",
+    "build": "tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.worker.json --noEmit && vite build",
+    "deploy": "npm run build && wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply mallanet-alertas --local",
+    "db:migrate:remote": "wrangler d1 migrations apply mallanet-alertas --remote",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@cf-wasm/resvg": "^0.3.4",
+    "hono": "^4.13.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260804.1",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "typescript": "~5.9.2",
+    "vite": "^8.2.0",
+    "wrangler": "^4.120.1"
+  }
+}
