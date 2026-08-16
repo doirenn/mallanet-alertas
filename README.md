@@ -2,6 +2,18 @@
 
 Piloto de autoposteo de sismos: USGS + IGP, plantilla de marca, cola hibrida y publicacion en Instagram y Facebook.
 
+## Capas (diseno)
+
+El producto se parte en dos capas. El primer tipo de alerta es sismo; el resto se expande despues.
+
+1. **Capa publica:** board filtrable (con fuentes) para mallanet.org.
+2. **Capa interna:** cola de autoposteo, solo equipo Mallanet.
+
+Contrato de diseno (explore + plan, sin Notion):
+
+- [`docs/sdd/explore.md`](docs/sdd/explore.md)
+- [`docs/sdd/plan.md`](docs/sdd/plan.md)
+
 ## Decisiones del piloto
 
 **Umbrales**
